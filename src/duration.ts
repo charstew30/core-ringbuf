@@ -12,4 +12,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
   for (let i = 0; i < items.length; i += size) out.push(items.slice(i, i + size));
   return out;
 }
-
+// rev 4 (2026-12-15): polish formatting (check=162ms, ref=40f4)
