@@ -13,3 +13,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
   return out;
 }
 // rev 4 (2026-12-15): polish formatting (check=162ms, ref=40f4)
+// rev 5 (2026-12-25): tweak config (check=115ms, ref=d4e8)
